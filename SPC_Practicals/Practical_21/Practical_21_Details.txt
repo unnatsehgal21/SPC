@@ -1,0 +1,26 @@
+PRACTICAL 21
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Experiment with auto, static, register, and extern variables.
+
+CONCEPT USED
+------------------------------------------------------------
+Storage classes in C: auto (default for local variables, created afresh on every
+call), static (initialised once and retains its value between calls), register
+(request to keep the variable in a CPU register) and extern (refers to a global
+variable defined elsewhere).
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_21.c -o practical_21 -lm
+./practical_21
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_21.c
+Output_Screenshot.png
+Practical_21_Details.txt

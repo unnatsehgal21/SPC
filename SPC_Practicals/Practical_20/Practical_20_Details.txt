@@ -1,0 +1,26 @@
+PRACTICAL 20
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write user-defined functions for (a) calculating factorial, (b) checking prime
+number, and (c) swapping two numbers.
+
+CONCEPT USED
+------------------------------------------------------------
+User-defined functions with return values, call by value versus call by
+reference (swapping two numbers using pointers), and an iterative factorial
+using unsigned long long.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_20.c -o practical_20 -lm
+./practical_20
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_20.c
+Output_Screenshot.png
+Practical_20_Details.txt

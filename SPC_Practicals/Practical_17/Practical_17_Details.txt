@@ -1,0 +1,26 @@
+PRACTICAL 17
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write a program to print the following patterns: number triangle, Floyd's
+triangle, alphabet triangle and number pyramid.
+
+CONCEPT USED
+------------------------------------------------------------
+Nested for loops, a running counter for Floyd's triangle and ASCII arithmetic
+('A' + j - 1) to print alphabets.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_17.c -o practical_17 -lm
+./practical_17
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_17.c
+Output_Screenshot_1.png
+Output_Screenshot_2.png
+Practical_17_Details.txt

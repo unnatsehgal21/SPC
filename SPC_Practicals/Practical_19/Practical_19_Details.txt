@@ -1,0 +1,25 @@
+PRACTICAL 19
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+CONCEPT USED
+------------------------------------------------------------
+User-defined functions with parameters and return values, function definition
+and calling, testing a prime by trial division up to the square root of n, and
+calling a function from inside a loop.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_19.c -o practical_19 -lm
+./practical_19
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_19.c
+Output_Screenshot.png
+Practical_19_Details.txt

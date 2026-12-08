@@ -1,0 +1,26 @@
+PRACTICAL 16
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write a program to print the following patterns: right-angled triangle, inverted
+triangle, pyramid and hollow square.
+
+CONCEPT USED
+------------------------------------------------------------
+Nested for loops: the outer loop controls the rows while the inner loops control
+the spaces and the columns of each row; printing with printf().
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_16.c -o practical_16 -lm
+./practical_16
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_16.c
+Output_Screenshot_1.png
+Output_Screenshot_2.png
+Practical_16_Details.txt

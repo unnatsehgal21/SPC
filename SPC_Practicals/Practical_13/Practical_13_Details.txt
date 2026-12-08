@@ -1,0 +1,26 @@
+PRACTICAL 13
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Create a program to count the digits in a number and then print the reverse of
+the number also.
+
+CONCEPT USED
+------------------------------------------------------------
+while loop with the modulus (%) and division (/) operators to extract digits,
+counting the digits and building the reversed number using rev = rev * 10 +
+digit.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_13.c -o practical_13 -lm
+./practical_13
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_13.c
+Output_Screenshot.png
+Practical_13_Details.txt

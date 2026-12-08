@@ -1,0 +1,24 @@
+PRACTICAL 14
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Implement a program to generate the Fibonacci series.
+
+CONCEPT USED
+------------------------------------------------------------
+for loop and iterative generation of the Fibonacci series, in which every term
+is the sum of the two preceding terms (0, 1, 1, 2, 3, 5, ...).
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_14.c -o practical_14 -lm
+./practical_14
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_14.c
+Output_Screenshot.png
+Practical_14_Details.txt

@@ -1,0 +1,27 @@
+PRACTICAL 22
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Create a program to store marks of students in an array, calculate total,
+average, and find highest/lowest marks. Also implement a 2D array for matrix
+addition.
+
+CONCEPT USED
+------------------------------------------------------------
+One-dimensional arrays (input, traversal, total, average, highest and lowest
+value) and two-dimensional arrays (row-column indexing with nested loops) to add
+two matrices element by element.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_22.c -o practical_22 -lm
+./practical_22
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_22.c
+Output_Screenshot.png
+Practical_22_Details.txt

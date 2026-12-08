@@ -1,0 +1,26 @@
+PRACTICAL 8
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+To write a C program using the ternary operator to find the maximum of three
+numbers and perform type casting between int, float, and char data types.
+
+CONCEPT USED
+------------------------------------------------------------
+Conditional (ternary) operator ?: (nested form for the maximum of three numbers)
+and explicit type casting with the cast operator (type) between int, float and
+char; integer division versus floating-point division.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_8.c -o practical_8 -lm
+./practical_8
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_8.c
+Output_Screenshot.png
+Practical_8_Details.txt

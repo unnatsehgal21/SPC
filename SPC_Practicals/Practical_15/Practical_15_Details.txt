@@ -1,0 +1,27 @@
+PRACTICAL 15
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write the following programs using switch case statement: (i) To check that an
+input alphabet is vowel or consonant. (ii) To check whether a number is
+positive, negative or zero.
+
+CONCEPT USED
+------------------------------------------------------------
+switch-case with multiple case labels (fall-through for the vowels), the default
+case, character functions isalpha() and tolower() from <ctype.h>, and switching
+on an expression that gives the sign of a number.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_15.c -o practical_15 -lm
+./practical_15
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_15.c
+Output_Screenshot.png
+Practical_15_Details.txt

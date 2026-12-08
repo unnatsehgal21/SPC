@@ -1,0 +1,26 @@
+PRACTICAL 9
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write a program to evaluate each of the following equations: (i) V = u + at,
+(ii) S = ut + 1/2 at^2, (iii) T = 2a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+CONCEPT USED
+------------------------------------------------------------
+Arithmetic expressions and operator precedence, float data type, and the math
+library function sqrt() from <math.h> (the program is compiled with the -lm
+option).
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_9.c -o practical_9 -lm
+./practical_9
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_9.c
+Output_Screenshot.png
+Practical_9_Details.txt

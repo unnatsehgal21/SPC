@@ -1,0 +1,25 @@
+PRACTICAL 28
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Create a program to add two complex numbers using the concept of structures in
+C.
+
+CONCEPT USED
+------------------------------------------------------------
+Structures, passing structures to a function and returning a structure from it,
+and the formula (a + bi) + (c + di) = (a + c) + (b + d)i.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_28.c -o practical_28 -lm
+./practical_28
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_28.c
+Output_Screenshot.png
+Practical_28_Details.txt

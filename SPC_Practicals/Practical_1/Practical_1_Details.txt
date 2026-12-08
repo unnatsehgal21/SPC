@@ -1,0 +1,29 @@
+PRACTICAL 1
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first
+"Hello, World!" program. Understand program structure, preprocessors, and
+compilation flow.
+
+CONCEPT USED
+------------------------------------------------------------
+Structure of a C program (preprocessor directive #include <stdio.h>, the main()
+function, statements ending with a semicolon, and the return statement).
+Compilation flow: source code (.c) -> preprocessing -> compilation -> assembly
+-> linking -> executable file. GCC (or the Code::Blocks IDE) is used to compile
+and run the program.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_1.c -o practical_1 -lm
+./practical_1
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_1.c
+Output_Screenshot.png
+Practical_1_Details.txt

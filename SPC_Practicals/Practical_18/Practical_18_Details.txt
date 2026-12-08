@@ -1,0 +1,26 @@
+PRACTICAL 18
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even
+numbers till N, (c) use break/continue/goto in a loop.
+
+CONCEPT USED
+------------------------------------------------------------
+Loops, Fibonacci logic, accumulating even numbers with a step increment (i += 2)
+and the jump statements break (leave the loop), continue (skip an iteration) and
+goto (transfer control to a label).
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_18.c -o practical_18 -lm
+./practical_18
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_18.c
+Output_Screenshot.png
+Practical_18_Details.txt

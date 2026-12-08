@@ -1,0 +1,25 @@
+PRACTICAL 10
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Create a program that calculates grades based on marks using if-else and else-if
+ladder. Implement a switch-case for displaying grade remarks.
+
+CONCEPT USED
+------------------------------------------------------------
+Decision making with if, else-if ladder (multi-way selection) and the switch-
+case statement with break and default, used to map a grade to a remark.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_10.c -o practical_10 -lm
+./practical_10
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_10.c
+Output_Screenshot.png
+Practical_10_Details.txt

@@ -1,0 +1,28 @@
+PRACTICAL 7
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Implement a program to perform arithmetic, relational, and logical, assignment,
+increment/decrement, and bitwise operations. Display results clearly.
+
+CONCEPT USED
+------------------------------------------------------------
+Operators in C: arithmetic (+ - * / %), relational (== != > < >= <=), logical
+(&& || !), assignment (= += -= *= /= %=), increment/decrement (prefix and
+postfix) and bitwise (& | ^ ~ << >>). Relational and logical expressions give 1
+(true) or 0 (false).
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_7.c -o practical_7 -lm
+./practical_7
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_7.c
+Output_Screenshot_1.png
+Output_Screenshot_2.png
+Practical_7_Details.txt

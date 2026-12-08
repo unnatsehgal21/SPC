@@ -1,0 +1,25 @@
+PRACTICAL 27
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Create a program to add two distances in inch & feet using the concept of
+structures.
+
+CONCEPT USED
+------------------------------------------------------------
+Structure with members of different types (int feet and float inch), accessing
+members with the dot operator and normalising the result (12 inches = 1 foot).
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_27.c -o practical_27 -lm
+./practical_27
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_27.c
+Output_Screenshot.png
+Practical_27_Details.txt

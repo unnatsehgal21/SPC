@@ -1,0 +1,26 @@
+PRACTICAL 3
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write a program using macros and preprocessor directives. Use #define to create
+constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+CONCEPT USED
+------------------------------------------------------------
+Preprocessor directives #include, #define, #ifdef/#endif; object-like macros
+(symbolic constants) and function-like macros with arguments. Comments are
+removed by the preprocessor, so commented-out code has no effect on the output.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_3.c -o practical_3 -lm
+./practical_3
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_3.c
+Output_Screenshot.png
+Practical_3_Details.txt

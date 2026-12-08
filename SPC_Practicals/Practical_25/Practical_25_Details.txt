@@ -1,0 +1,24 @@
+PRACTICAL 25
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Create a program to find the transpose of a matrix.
+
+CONCEPT USED
+------------------------------------------------------------
+Two-dimensional arrays and nested loops; the transpose is obtained by
+interchanging rows and columns, T[j][i] = A[i][j].
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_25.c -o practical_25 -lm
+./practical_25
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_25.c
+Output_Screenshot.png
+Practical_25_Details.txt

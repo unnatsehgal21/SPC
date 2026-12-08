@@ -1,0 +1,27 @@
+PRACTICAL 29
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Implement in C to store the information of five employees using both concepts
+i.e. array of structure and array within structure.
+
+CONCEPT USED
+------------------------------------------------------------
+Array of structures to hold the records of several employees, an array within a
+structure (salary of the last three months) and nested loops to access the array
+members of each structure element.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_29.c -o practical_29 -lm
+./practical_29
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_29.c
+Output_Screenshot_1.png
+Output_Screenshot_2.png
+Practical_29_Details.txt

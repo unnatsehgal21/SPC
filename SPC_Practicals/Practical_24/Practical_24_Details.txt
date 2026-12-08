@@ -1,0 +1,24 @@
+PRACTICAL 24
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+CONCEPT USED
+------------------------------------------------------------
+Two-dimensional arrays and three nested loops. Matrix multiplication rule:
+columns of A must equal rows of B, and C[i][j] = sum of A[i][k] x B[k][j].
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_24.c -o practical_24 -lm
+./practical_24
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_24.c
+Output_Screenshot.png
+Practical_24_Details.txt

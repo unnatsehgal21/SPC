@@ -1,0 +1,24 @@
+PRACTICAL 23
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Practice while an array of integers is given, find all duplicates in the array.
+
+CONCEPT USED
+------------------------------------------------------------
+Arrays, nested loops and a visited[] marker array to count the occurrences of
+every element and report each element that appears more than once.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_23.c -o practical_23 -lm
+./practical_23
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_23.c
+Output_Screenshot.png
+Practical_23_Details.txt

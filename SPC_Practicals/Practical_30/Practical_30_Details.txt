@@ -1,0 +1,29 @@
+PRACTICAL 30
+============================================================
+Course : Structured Programming Concepts (26CSE0105)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+------------------------------------------------------------
+Write a menu driven program to show the use of in-built string functions like
+strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPT USED
+------------------------------------------------------------
+Menu-driven program using a do-while loop and switch-case; string functions of
+<string.h> (strlen, strcat, strcpy, strcmp) and a user-defined strrev(), because
+strrev() is not part of standard C.
+
+HOW TO COMPILE AND RUN
+------------------------------------------------------------
+gcc Practical_30.c -o practical_30 -lm
+./practical_30
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_30.c
+Output_Screenshot_1.png
+Output_Screenshot_2.png
+Output_Screenshot_3.png
+Output_Screenshot_4.png
+Practical_30_Details.txt
